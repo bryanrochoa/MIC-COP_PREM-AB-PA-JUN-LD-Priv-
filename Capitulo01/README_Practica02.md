@@ -82,7 +82,7 @@ Paso 2. Enviar el prompt:
 ```text
 Necesito comunicar a los colaboradores de una empresa de intralogística la iniciativa "Copilot responsable: más tiempo para lo importante".
 Audiencia: personal comercial, administrativo y de servicio.
-Propón: un mensaje principal de máximo 8 palabras, tres ideas de apoyo de una línea (verificar siempre los resultados, no compartir información confidencial fuera de Microsoft 365 y usar prompts claros) y una descripción visual para una infografía vertical con estilo corporativo, colores azul y amarillo, íconos simples y poco texto.
+Propón: un mensaje principal de máximo 8 palabras, tres ideas de apoyo de una línea (verificar siempre los resultados, no compartir información confidencial fuera de Microsoft 365 y usar prompts claros) Aun no diseñes ningun archivo multimedia. Primero analicemos.
 ```
 
 ### Tarea 2. Generar y refinar la infografía (5 min)
